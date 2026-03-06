@@ -1,0 +1,23 @@
+# Welcome to the Python coding playground.
+# For this problem, use one of these arithmetic operators:
+# * or /
+
+# Type your code here:
+print('"Sample Conversion"')
+print()
+print('Case Scenario # 1')
+print('A patient is prescribed 500 mg of a medication. However, the medication available in the pharmacy is labeled in grams (g). Convert 500 mg to grams.')
+print()
+x1 = 500
+x2 = 2.5
+y = 1000
+g_result = x1 / y
+mg_result = y * x2
+print('Result:')
+print('mg to g =', g_result, 'g')
+print()
+print('Case Scenario # 2')
+print('A vial contains 2.5g of an antibiotic. The prescription is in mg, dispense the exact amount of medication through conversion.')
+print()
+print('Result:')
+print('g to mg =', mg_result, 'mg')
